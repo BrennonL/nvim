@@ -39,8 +39,8 @@ vim.keymap.set("n", "<leader>h", "nohlsearch<CR>")
 require("lazy").setup({
 
   spec = {
-    { import = "plugins" } --! Add my plugins here
+    { import = "rebelot/kanagawa.nvim" } --! Add my plugins here
   },
-  install = {colorscheme = {"habamax"}},
+  install = {colorscheme = {"kanaqawa"}},
   checker = {enabled = true}
 })
